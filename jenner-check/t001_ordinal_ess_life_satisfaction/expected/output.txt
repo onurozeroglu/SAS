@@ -1,0 +1,1319 @@
+                                                        stflife                    04:26 Tuesday, December 1, 2026     1
+
+                                                   The FREQ Procedure
+
+                                                                 Cumulative    Cumulative
+                            stflife    Frequency    Percent     Frequency      Percent
+                            ----------------------------------------------------------------
+                            3                  6      6.67            6         6.67
+                            4                 10     11.11           16        17.78
+                            5                  6      6.67           22        24.44
+                            6                  2      2.22           24        26.67
+                            7                 19     21.11           43        47.78
+                            8                 24     26.67           67        74.44
+                            9                 12     13.33           79        87.78
+                            10                11     12.22           90       100.00
+
+                                                         stfdem                    04:26 Tuesday, December 1, 2026     2
+
+                                                   The FREQ Procedure
+
+                                                                Cumulative    Cumulative
+                            stfdem    Frequency    Percent     Frequency      Percent
+                            ---------------------------------------------------------------
+                            2                 9     10.00            9        10.00
+                            3                 9     10.00           18        20.00
+                            4                15     16.67           33        36.67
+                            5                 7      7.78           40        44.44
+                            6                 8      8.89           48        53.33
+                            7                14     15.56           62        68.89
+                            8                13     14.44           75        83.33
+                            9                 8      8.89           83        92.22
+                            10                7      7.78           90       100.00
+
+                                                        polintr                    04:26 Tuesday, December 1, 2026     3
+
+                                                   The FREQ Procedure
+
+                                                                 Cumulative    Cumulative
+                            polintr    Frequency    Percent     Frequency      Percent
+                            ----------------------------------------------------------------
+                            1                 22     24.44           22        24.44
+                            2                 22     24.44           44        48.89
+                            3                 26     28.89           70        77.78
+                            4                 20     22.22           90       100.00
+
+                                                        hinctnta                   04:26 Tuesday, December 1, 2026     4
+
+                                                   The FREQ Procedure
+
+                                                                 Cumulative    Cumulative
+                           hinctnta    Frequency    Percent     Frequency      Percent
+                           -----------------------------------------------------------------
+                           1                  14     15.56           14        15.56
+                           2                  12     13.33           26        28.89
+                           3                   7      7.78           33        36.67
+                           4                  11     12.22           44        48.89
+                           5                  10     11.11           54        60.00
+                           6                   7      7.78           61        67.78
+                           7                   9     10.00           70        77.78
+                           8                  10     11.11           80        88.89
+                           9                   6      6.67           86        95.56
+                           10                  4      4.44           90       100.00
+
+                                                         SCLACT                    04:26 Tuesday, December 1, 2026     5
+
+                                                   The FREQ Procedure
+
+                                                                Cumulative    Cumulative
+                            sclact    Frequency    Percent     Frequency      Percent
+                            ---------------------------------------------------------------
+                            1                11     12.22           11        12.22
+                            2                13     14.44           24        26.67
+                            3                35     38.89           59        65.56
+                            4                12     13.33           71        78.89
+                            5                19     21.11           90       100.00
+
+                                                        trstplt                    04:26 Tuesday, December 1, 2026     6
+
+                                                   The FREQ Procedure
+
+                                                                 Cumulative    Cumulative
+                            trstplt    Frequency    Percent     Frequency      Percent
+                            ----------------------------------------------------------------
+                            0                 10     11.11           10        11.11
+                            1                  4      4.44           14        15.56
+                            2                  7      7.78           21        23.33
+                            3                 14     15.56           35        38.89
+                            4                  6      6.67           41        45.56
+                            5                  8      8.89           49        54.44
+                            6                  4      4.44           53        58.89
+                            7                 15     16.67           68        75.56
+                            8                  7      7.78           75        83.33
+                            9                  8      8.89           83        92.22
+                            10                 7      7.78           90       100.00
+
+                                                          GNDR                     04:26 Tuesday, December 1, 2026     7
+
+                                                   The FREQ Procedure
+
+                                                               Cumulative    Cumulative
+                             gndr    Frequency    Percent     Frequency      Percent
+                             -------------------------------------------------------------
+                             1              46     51.11           46        51.11
+                             2              44     48.89           90       100.00
+
+                                                   The Jenner System               04:26 Tuesday, December 1, 2026     8
+
+
+                                                    The MI Procedure
+
+
+                                                   Model Information                 
+
+                                  Description                       Value            
+                                  --------------------------------  -----------------
+                                  Data Set                          WORK.E04         
+                                  Method                            MCMC             
+                                  Multiple Imputation Chain         Single Chain     
+                                  Initial Estimates for MCMC        EM Posterior Mode
+                                  Start                             Starting Value   
+                                  Prior                             Jeffreys         
+                                  Number of Imputations             0                
+                                  Number of Burn-in Iterations      200              
+                                  Number of Iterations              100              
+                                  Seed for random number generator  20200101         
+
+
+
+                                                                                                         Missing Data Patterns                                                                                                          
+
+   Group  lq        democracy  age       interest  trust     _SCLACT   gndr      edu       income        Freq   Percent   Mean lq  Mean democracy   Mean age  Mean interest  Mean trust  Mean _SCLACT  Mean gndr   Mean edu  Mean income
+--------  --------  ---------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------------  ---------  -------------  ----------  ------------  ---------  ---------  -----------
+       1  X         X          X         X         X         X         X         X         X               90    100.00  1.988889        1.866667  53.044444       1.977778    1.711111      2.077778   1.488889  13.488889     1.622222
+
+
+
+                                                   The Jenner System               04:26 Tuesday, December 1, 2026     9
+
+                                                   The FREQ Procedure
+
+                                                Table of democracy by lq
+
+                                      democracy     lq
+
+                                      Frequency|
+                                      Percent  |
+                                      Row Pct  |
+                                      Col Pct  |       1|       2|       3|  Total
+                                      ---------+--------+--------+--------+
+                                             1 |      8 |     19 |     13 |     40
+                                               |   8.89 |  21.11 |  14.44 |  44.44
+                                               |  20.00 |  47.50 |  32.50 |
+                                               |  33.33 |  44.19 |  56.52 |
+                                      ---------+--------+--------+--------+
+                                             2 |      4 |     14 |      4 |     22
+                                               |   4.44 |  15.56 |   4.44 |  24.44
+                                               |  18.18 |  63.64 |  18.18 |
+                                               |  16.67 |  32.56 |  17.39 |
+                                      ---------+--------+--------+--------+
+                                             3 |     12 |     10 |      6 |     28
+                                               |  13.33 |  11.11 |   6.67 |  31.11
+                                               |  42.86 |  35.71 |  21.43 |
+                                               |  50.00 |  23.26 |  26.09 |
+                                      ---------+--------+--------+--------+
+                                      Total          24       43       23       90
+                                                  26.67    47.78    25.56   100.00
+
+
+                                                   The Jenner System               04:26 Tuesday, December 1, 2026    10
+
+                                                   The FREQ Procedure
+
+                                                 Table of income by lq
+
+                                      income     lq
+
+                                      Frequency|
+                                      Percent  |
+                                      Row Pct  |
+                                      Col Pct  |       1|       2|       3|  Total
+                                      ---------+--------+--------+--------+
+                                             1 |     12 |     20 |     12 |     44
+                                               |  13.33 |  22.22 |  13.33 |  48.89
+                                               |  27.27 |  45.45 |  27.27 |
+                                               |  50.00 |  46.51 |  52.17 |
+                                      ---------+--------+--------+--------+
+                                             2 |     10 |     17 |      9 |     36
+                                               |  11.11 |  18.89 |  10.00 |  40.00
+                                               |  27.78 |  47.22 |  25.00 |
+                                               |  41.67 |  39.53 |  39.13 |
+                                      ---------+--------+--------+--------+
+                                             3 |      2 |      6 |      2 |     10
+                                               |   2.22 |   6.67 |   2.22 |  11.11
+                                               |  20.00 |  60.00 |  20.00 |
+                                               |   8.33 |  13.95 |   8.70 |
+                                      ---------+--------+--------+--------+
+                                      Total          24       43       23       90
+                                                  26.67    47.78    25.56   100.00
+
+
+                                                   The Jenner System               04:26 Tuesday, December 1, 2026    11
+
+                                                   The FREQ Procedure
+
+                                                  Table of _gndr by lq
+
+                                      _gndr     lq
+
+                                      Frequency|
+                                      Percent  |
+                                      Row Pct  |
+                                      Col Pct  |       1|       2|       3|  Total
+                                      ---------+--------+--------+--------+
+                                      Female   |      9 |     23 |     12 |     44
+                                               |  10.00 |  25.56 |  13.33 |  48.89
+                                               |  20.45 |  52.27 |  27.27 |
+                                               |  37.50 |  53.49 |  52.17 |
+                                      ---------+--------+--------+--------+
+                                      Male     |     15 |     20 |     11 |     46
+                                               |  16.67 |  22.22 |  12.22 |  51.11
+                                               |  32.61 |  43.48 |  23.91 |
+                                               |  62.50 |  46.51 |  47.83 |
+                                      ---------+--------+--------+--------+
+                                      Total          24       43       23       90
+                                                  26.67    47.78    25.56   100.00
+
+
+                                                   The Jenner System               04:26 Tuesday, December 1, 2026    12
+
+                                                   The FREQ Procedure
+
+                                                  Table of trust by lq
+
+                                      trust     lq
+
+                                      Frequency|
+                                      Percent  |
+                                      Row Pct  |
+                                      Col Pct  |       1|       2|       3|  Total
+                                      ---------+--------+--------+--------+
+                                             1 |     14 |     16 |     11 |     41
+                                               |  15.56 |  17.78 |  12.22 |  45.56
+                                               |  34.15 |  39.02 |  26.83 |
+                                               |  58.33 |  37.21 |  47.83 |
+                                      ---------+--------+--------+--------+
+                                             2 |      8 |     18 |      8 |     34
+                                               |   8.89 |  20.00 |   8.89 |  37.78
+                                               |  23.53 |  52.94 |  23.53 |
+                                               |  33.33 |  41.86 |  34.78 |
+                                      ---------+--------+--------+--------+
+                                             3 |      2 |      9 |      4 |     15
+                                               |   2.22 |  10.00 |   4.44 |  16.67
+                                               |  13.33 |  60.00 |  26.67 |
+                                               |   8.33 |  20.93 |  17.39 |
+                                      ---------+--------+--------+--------+
+                                      Total          24       43       23       90
+                                                  26.67    47.78    25.56   100.00
+
+
+                                                   The Jenner System               04:26 Tuesday, December 1, 2026    13
+
+                                                   The FREQ Procedure
+
+                                                Table of interest by lq
+
+                                      interest     lq
+
+                                      Frequency|
+                                      Percent  |
+                                      Row Pct  |
+                                      Col Pct  |       1|       2|       3|  Total
+                                      ---------+--------+--------+--------+
+                                             1 |      9 |     11 |      2 |     22
+                                               |  10.00 |  12.22 |   2.22 |  24.44
+                                               |  40.91 |  50.00 |   9.09 |
+                                               |  37.50 |  25.58 |   8.70 |
+                                      ---------+--------+--------+--------+
+                                             2 |     11 |     25 |     12 |     48
+                                               |  12.22 |  27.78 |  13.33 |  53.33
+                                               |  22.92 |  52.08 |  25.00 |
+                                               |  45.83 |  58.14 |  52.17 |
+                                      ---------+--------+--------+--------+
+                                             3 |      4 |      7 |      9 |     20
+                                               |   4.44 |   7.78 |  10.00 |  22.22
+                                               |  20.00 |  35.00 |  45.00 |
+                                               |  16.67 |  16.28 |  39.13 |
+                                      ---------+--------+--------+--------+
+                                      Total          24       43       23       90
+                                                  26.67    47.78    25.56   100.00
+
+
+                                                   The Jenner System               04:26 Tuesday, December 1, 2026    14
+
+                                                   The FREQ Procedure
+
+                                                 Table of _SCLACT by lq
+
+                                      _SCLACT     lq
+
+                                      Frequency|
+                                      Percent  |
+                                      Row Pct  |
+                                      Col Pct  |       1|       2|       3|  Total
+                                      ---------+--------+--------+--------+
+                                             1 |      5 |     10 |      9 |     24
+                                               |   5.56 |  11.11 |  10.00 |  26.67
+                                               |  20.83 |  41.67 |  37.50 |
+                                               |  20.83 |  23.26 |  39.13 |
+                                      ---------+--------+--------+--------+
+                                             2 |      9 |     19 |      7 |     35
+                                               |  10.00 |  21.11 |   7.78 |  38.89
+                                               |  25.71 |  54.29 |  20.00 |
+                                               |  37.50 |  44.19 |  30.43 |
+                                      ---------+--------+--------+--------+
+                                             3 |     10 |     14 |      7 |     31
+                                               |  11.11 |  15.56 |   7.78 |  34.44
+                                               |  32.26 |  45.16 |  22.58 |
+                                               |  41.67 |  32.56 |  30.43 |
+                                      ---------+--------+--------+--------+
+                                      Total          24       43       23       90
+                                                  26.67    47.78    25.56   100.00
+
+
+                                                   The Jenner System               04:26 Tuesday, December 1, 2026    15
+
+                                                  The MEANS Procedure
+
+                           N
+                   lq    Obs    Variable     N            Mean         Std Dev         Minimum         Maximum
+         -----------------------------------------------------------------------------------------------------
+                    1     24    age         24      46.8750000      16.8711550      19.0000000      82.0000000
+                                edu         24      12.5833333       3.5129161       8.0000000      19.0000000
+
+                    2     43    age         43      56.3488372      19.7338044      18.0000000      85.0000000
+                                edu         43      14.1395349       3.6876977       8.0000000      20.0000000
+
+                    3     23    age         23      53.3043478      20.5347483      19.0000000      84.0000000
+                                edu         23      13.2173913       3.9422712       8.0000000      19.0000000
+         -----------------------------------------------------------------------------------------------------
+
+
+                                                   The Jenner System               04:26 Tuesday, December 1, 2026    16
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information             
+
+                                      Data Set                   WORK.E03        
+                                      Response Variable          lq              
+                                      Number of Response Levels  3               
+                                      Weight Variable            anweight        
+                                      Model                      cumulative logit
+                                      Optimization Technique     Fisher's scoring
+
+                                         Number of Observations Read        90
+                                         Number of Observations Used        90
+                                         Sum of Weights Read           103.717
+                                         Sum of Weights Used           103.717
+
+                                                    Response Profile                   
+
+                                 Ordered Value  lq        Total Frequency  Total Weight
+                                 -------------  --------  ---------------  ------------
+                                             1  1                      24        28.068
+                                             2  2                      43         50.44
+                                             3  3                      23        25.209
+
+                           Probabilities modeled are cumulated over the lower Ordered Values.
+
+                                                Class Level Information        
+
+                                                              Design Variables
+                                        Class      Value                       
+                                        ---------  --------  --------  --------
+                                        democracy  1                1         0
+                                                   2                0         1
+                                                   3                0         0
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                    Score Test for the Proportional Odds Assumption
+
+                                    Chi-Square        DF  Pr > ChiSq
+                                    ----------  --------  ----------
+                                        3.1127         2      0.2109
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC               221.409                   217.466
+                                  SC                226.408                   227.465
+                                  -2 Log L          217.409                   209.466
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio      7.9426         2      0.0188
+                                   Score                 7.4016         2      0.0247
+                                   Wald                  7.9211         2      0.0191
+
+                                               Type 3 Analysis of Effects           
+
+                                    Effect           DF  Wald Chi-Square  Pr > ChiSq
+                                    ---------  --------  ---------------  ----------
+                                    democracy         2           7.9211      0.0191
+
+                                        Analysis of Maximum Likelihood Estimates                      
+
+                  Parameter                  DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+                  ---------  --------  --------  --------  --------------  ---------------  ----------
+                  Intercept  1                1   -0.2686          0.3331           0.6501      0.4201
+                  Intercept  2                1    1.9945          0.3943          25.5881      <.0001
+                  democracy  1                1   -1.2449          0.4493           7.6753      0.0056
+                  democracy  2                1   -0.9400          0.5059           3.4527      0.0631
+
+                                                  Odds Ratio Estimates                    
+
+                                                                95% Wald Confidence Limits
+                              Effect            Point Estimate                            
+                              ----------------  --------------  ------------  ------------
+                              democracy 1 vs 3           0.288         0.119         0.695
+                              democracy 2 vs 3           0.391         0.145         1.053
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      42.0  Somers' D     0.183
+                             Percent Discordant      23.7  Gamma         0.278
+                             Percent Tied            34.3  Tau-a         0.117
+                             Pairs                   2573  c             0.591
+
+
+                                                   The Jenner System               04:26 Tuesday, December 1, 2026    17
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information             
+
+                                      Data Set                   WORK.E03        
+                                      Response Variable          lq              
+                                      Number of Response Levels  3               
+                                      Weight Variable            anweight        
+                                      Model                      cumulative logit
+                                      Optimization Technique     Fisher's scoring
+
+                                         Number of Observations Read        90
+                                         Number of Observations Used        90
+                                         Sum of Weights Read           103.717
+                                         Sum of Weights Used           103.717
+
+                                                    Response Profile                   
+
+                                 Ordered Value  lq        Total Frequency  Total Weight
+                                 -------------  --------  ---------------  ------------
+                                             1  1                      24        28.068
+                                             2  2                      43         50.44
+                                             3  3                      23        25.209
+
+                           Probabilities modeled are cumulated over the lower Ordered Values.
+
+                                                Class Level Information        
+
+                                                              Design Variables
+                                         Class     Value                       
+                                         --------  --------  --------  --------
+                                         income    1                1         0
+                                                   2                0         1
+                                                   3                0         0
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                    Score Test for the Proportional Odds Assumption
+
+                                    Chi-Square        DF  Pr > ChiSq
+                                    ----------  --------  ----------
+                                        1.8834         2      0.3900
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC               221.409                   225.005
+                                  SC                226.408                   235.004
+                                  -2 Log L          217.409                   217.005
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio      0.4037         2      0.8172
+                                   Score                 0.4215         2      0.8100
+                                   Wald                  0.3873         2      0.8239
+
+                                              Type 3 Analysis of Effects           
+
+                                    Effect          DF  Wald Chi-Square  Pr > ChiSq
+                                    --------  --------  ---------------  ----------
+                                    income           2           0.3873      0.8239
+
+                                        Analysis of Maximum Likelihood Estimates                      
+
+                  Parameter                  DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+                  ---------  --------  --------  --------  --------------  ---------------  ----------
+                  Intercept  1                1   -1.1939          0.5594           4.5548      0.0328
+                  Intercept  2                1    0.9403          0.5538           2.8832      0.0895
+                  income     1                1    0.1441          0.6015           0.0574      0.8107
+                  income     2                1    0.3346          0.6177           0.2934      0.5881
+
+                                                 Odds Ratio Estimates                   
+
+                                                              95% Wald Confidence Limits
+                               Effect         Point Estimate                            
+                               -------------  --------------  ------------  ------------
+                               income 1 vs 3           1.155         0.355         3.755
+                               income 2 vs 3           1.397         0.416         4.689
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      30.1  Somers' D     0.016
+                             Percent Discordant      28.5  Gamma         0.027
+                             Percent Tied            41.4  Tau-a         0.010
+                             Pairs                   2573  c             0.508
+
+
+                                                   The Jenner System               04:26 Tuesday, December 1, 2026    18
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information             
+
+                                      Data Set                   WORK.E03        
+                                      Response Variable          lq              
+                                      Number of Response Levels  3               
+                                      Weight Variable            anweight        
+                                      Model                      cumulative logit
+                                      Optimization Technique     Fisher's scoring
+
+                                         Number of Observations Read        90
+                                         Number of Observations Used        90
+                                         Sum of Weights Read           103.717
+                                         Sum of Weights Used           103.717
+
+                                                    Response Profile                   
+
+                                 Ordered Value  lq        Total Frequency  Total Weight
+                                 -------------  --------  ---------------  ------------
+                                             1  1                      24        28.068
+                                             2  2                      43         50.44
+                                             3  3                      23        25.209
+
+                           Probabilities modeled are cumulated over the lower Ordered Values.
+
+                                                Class Level Information       
+
+                                                              Design Variables
+                                          Class     Value                     
+                                          --------  --------  ----------------
+                                          gndr      1                        1
+                                                    2                        0
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                    Score Test for the Proportional Odds Assumption
+
+                                    Chi-Square        DF  Pr > ChiSq
+                                    ----------  --------  ----------
+                                        1.8192         1      0.1774
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC               221.409                   222.525
+                                  SC                226.408                   230.024
+                                  -2 Log L          217.409                   216.525
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio      0.8841         1      0.3471
+                                   Score                 0.8794         1      0.3484
+                                   Wald                  0.8825         1      0.3475
+
+                                              Type 3 Analysis of Effects           
+
+                                    Effect          DF  Wald Chi-Square  Pr > ChiSq
+                                    --------  --------  ---------------  ----------
+                                    gndr             1           0.8825      0.3475
+
+                                        Analysis of Maximum Likelihood Estimates                      
+
+                  Parameter                  DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+                  ---------  --------  --------  --------  --------------  ---------------  ----------
+                  Intercept  1                1   -1.1637          0.2949          15.5738      <.0001
+                  Intercept  2                1    0.9785          0.2869          11.6351      0.0006
+                  gndr       1                1    0.3482          0.3707           0.8825      0.3475
+
+                                                 Odds Ratio Estimates                  
+
+                                                             95% Wald Confidence Limits
+                                Effect       Point Estimate                            
+                                -----------  --------------  ------------  ------------
+                                gndr 1 vs 2           1.417         0.685         2.929
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      29.7  Somers' D     0.091
+                             Percent Discordant      20.7  Gamma         0.180
+                             Percent Tied            49.6  Tau-a         0.058
+                             Pairs                   2573  c             0.545
+
+
+                                                   The Jenner System               04:26 Tuesday, December 1, 2026    19
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information             
+
+                                      Data Set                   WORK.E03        
+                                      Response Variable          lq              
+                                      Number of Response Levels  3               
+                                      Weight Variable            anweight        
+                                      Model                      cumulative logit
+                                      Optimization Technique     Fisher's scoring
+
+                                         Number of Observations Read        90
+                                         Number of Observations Used        90
+                                         Sum of Weights Read           103.717
+                                         Sum of Weights Used           103.717
+
+                                                    Response Profile                   
+
+                                 Ordered Value  lq        Total Frequency  Total Weight
+                                 -------------  --------  ---------------  ------------
+                                             1  1                      24        28.068
+                                             2  2                      43         50.44
+                                             3  3                      23        25.209
+
+                           Probabilities modeled are cumulated over the lower Ordered Values.
+
+                                                Class Level Information        
+
+                                                              Design Variables
+                                         Class     Value                       
+                                         --------  --------  --------  --------
+                                         trust     1                1         0
+                                                   2                0         1
+                                                   3                0         0
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                    Score Test for the Proportional Odds Assumption
+
+                                    Chi-Square        DF  Pr > ChiSq
+                                    ----------  --------  ----------
+                                        4.2923         2      0.1169
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC               221.409                   223.702
+                                  SC                226.408                   233.701
+                                  -2 Log L          217.409                   215.702
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio      1.7073         2      0.4259
+                                   Score                 1.7468         2      0.4175
+                                   Wald                  1.6477         2      0.4387
+
+                                              Type 3 Analysis of Effects           
+
+                                    Effect          DF  Wald Chi-Square  Pr > ChiSq
+                                    --------  --------  ---------------  ----------
+                                    trust            2           1.6477      0.4387
+
+                                        Analysis of Maximum Likelihood Estimates                      
+
+                  Parameter                  DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+                  ---------  --------  --------  --------  --------------  ---------------  ----------
+                  Intercept  1                1   -1.4300          0.4590           9.7059      0.0018
+                  Intercept  2                1    0.7260          0.4394           2.7301      0.0985
+                  trust      1                1    0.6470          0.5094           1.6133      0.2040
+                  trust      2                1    0.3912          0.5340           0.5368      0.4638
+
+                                                  Odds Ratio Estimates                  
+
+                                                              95% Wald Confidence Limits
+                                Effect        Point Estimate                            
+                                ------------  --------------  ------------  ------------
+                                trust 1 vs 3           1.910         0.704         5.183
+                                trust 2 vs 3           1.479         0.519         4.211
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      35.5  Somers' D     0.087
+                             Percent Discordant      26.9  Gamma         0.139
+                             Percent Tied            37.6  Tau-a         0.056
+                             Pairs                   2573  c             0.543
+
+
+                                                   The Jenner System               04:26 Tuesday, December 1, 2026    20
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information             
+
+                                      Data Set                   WORK.E03        
+                                      Response Variable          lq              
+                                      Number of Response Levels  3               
+                                      Weight Variable            anweight        
+                                      Model                      cumulative logit
+                                      Optimization Technique     Fisher's scoring
+
+                                         Number of Observations Read        90
+                                         Number of Observations Used        90
+                                         Sum of Weights Read           103.717
+                                         Sum of Weights Used           103.717
+
+                                                    Response Profile                   
+
+                                 Ordered Value  lq        Total Frequency  Total Weight
+                                 -------------  --------  ---------------  ------------
+                                             1  1                      24        28.068
+                                             2  2                      43         50.44
+                                             3  3                      23        25.209
+
+                           Probabilities modeled are cumulated over the lower Ordered Values.
+
+                                                Class Level Information        
+
+                                                              Design Variables
+                                         Class     Value                       
+                                         --------  --------  --------  --------
+                                         interest  1                1         0
+                                                   2                0         1
+                                                   3                0         0
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                    Score Test for the Proportional Odds Assumption
+
+                                    Chi-Square        DF  Pr > ChiSq
+                                    ----------  --------  ----------
+                                        4.3907         2      0.1113
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC               221.409                   221.862
+                                  SC                226.408                   231.861
+                                  -2 Log L          217.409                   213.862
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio      3.5465         2      0.1698
+                                   Score                 3.4579         2      0.1775
+                                   Wald                  3.5357         2      0.1707
+
+                                              Type 3 Analysis of Effects           
+
+                                    Effect          DF  Wald Chi-Square  Pr > ChiSq
+                                    --------  --------  ---------------  ----------
+                                    interest         2           3.5357      0.1707
+
+                                        Analysis of Maximum Likelihood Estimates                      
+
+                  Parameter                  DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+                  ---------  --------  --------  --------  --------------  ---------------  ----------
+                  Intercept  1                1   -1.5331          0.4368          12.3169      0.0004
+                  Intercept  2                1    0.6536          0.4102           2.5392      0.1111
+                  interest   1                1    1.0513          0.5638           3.4769      0.0622
+                  interest   2                1    0.4528          0.4729           0.9164      0.3384
+
+                                                 Odds Ratio Estimates                    
+
+                                                               95% Wald Confidence Limits
+                              Effect           Point Estimate                            
+                              ---------------  --------------  ------------  ------------
+                              interest 1 vs 3           2.861         0.948         8.640
+                              interest 2 vs 3           1.573         0.622         3.974
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      43.1  Somers' D     0.240
+                             Percent Discordant      19.1  Gamma         0.386
+                             Percent Tied            37.8  Tau-a         0.154
+                             Pairs                   2573  c             0.620
+
+
+                                                   The Jenner System               04:26 Tuesday, December 1, 2026    21
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information             
+
+                                      Data Set                   WORK.E03        
+                                      Response Variable          lq              
+                                      Number of Response Levels  3               
+                                      Weight Variable            anweight        
+                                      Model                      cumulative logit
+                                      Optimization Technique     Fisher's scoring
+
+                                         Number of Observations Read        90
+                                         Number of Observations Used        90
+                                         Sum of Weights Read           103.717
+                                         Sum of Weights Used           103.717
+
+                                                    Response Profile                   
+
+                                 Ordered Value  lq        Total Frequency  Total Weight
+                                 -------------  --------  ---------------  ------------
+                                             1  1                      24        28.068
+                                             2  2                      43         50.44
+                                             3  3                      23        25.209
+
+                           Probabilities modeled are cumulated over the lower Ordered Values.
+
+                                                Class Level Information        
+
+                                                              Design Variables
+                                         Class     Value                       
+                                         --------  --------  --------  --------
+                                         _SCLACT   1                1         0
+                                                   2                0         1
+                                                   3                0         0
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                    Score Test for the Proportional Odds Assumption
+
+                                    Chi-Square        DF  Pr > ChiSq
+                                    ----------  --------  ----------
+                                        0.9292         2      0.6284
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC               221.409                   224.278
+                                  SC                226.408                   234.277
+                                  -2 Log L          217.409                   216.278
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio      1.1309         2      0.5681
+                                   Score                 1.0929         2      0.5790
+                                   Wald                  1.1583         2      0.5604
+
+                                              Type 3 Analysis of Effects           
+
+                                    Effect          DF  Wald Chi-Square  Pr > ChiSq
+                                    --------  --------  ---------------  ----------
+                                    _SCLACT          2           1.1583      0.5604
+
+                                        Analysis of Maximum Likelihood Estimates                      
+
+                  Parameter                  DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+                  ---------  --------  --------  --------  --------------  ---------------  ----------
+                  Intercept  1                1   -0.7967          0.3364           5.6095      0.0179
+                  Intercept  2                1    1.3496          0.3563          14.3480      0.0002
+                  _SCLACT    1                1   -0.5217          0.4877           1.1445      0.2847
+                  _SCLACT    2                1   -0.1824          0.4309           0.1792      0.6721
+
+                                                  Odds Ratio Estimates                   
+
+                                                               95% Wald Confidence Limits
+                               Effect          Point Estimate                            
+                               --------------  --------------  ------------  ------------
+                               _SCLACT 1 vs 3           0.593         0.228         1.544
+                               _SCLACT 2 vs 3           0.833         0.358         1.939
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      39.5  Somers' D     0.124
+                             Percent Discordant      27.1  Gamma         0.186
+                             Percent Tied            33.4  Tau-a         0.080
+                             Pairs                   2573  c             0.562
+
+
+                                                   The Jenner System               04:26 Tuesday, December 1, 2026    22
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information             
+
+                                      Data Set                   WORK.E03        
+                                      Response Variable          lq              
+                                      Number of Response Levels  3               
+                                      Weight Variable            anweight        
+                                      Model                      cumulative logit
+                                      Optimization Technique     Fisher's scoring
+
+                                         Number of Observations Read        90
+                                         Number of Observations Used        90
+                                         Sum of Weights Read           103.717
+                                         Sum of Weights Used           103.717
+
+                                                    Response Profile                   
+
+                                 Ordered Value  lq        Total Frequency  Total Weight
+                                 -------------  --------  ---------------  ------------
+                                             1  1                      24        28.068
+                                             2  2                      43         50.44
+                                             3  3                      23        25.209
+
+                           Probabilities modeled are cumulated over the lower Ordered Values.
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                    Score Test for the Proportional Odds Assumption
+
+                                    Chi-Square        DF  Pr > ChiSq
+                                    ----------  --------  ----------
+                                        3.2156         1      0.0729
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC               221.409                   222.987
+                                  SC                226.408                   230.486
+                                  -2 Log L          217.409                   216.987
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio      0.4222         1      0.5158
+                                   Score                 0.4350         1      0.5095
+                                   Wald                  0.4088         1      0.5226
+
+                                        Analysis of Maximum Likelihood Estimates                  
+
+                      Parameter          DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+                      -----------  --------  --------  --------------  ---------------  ----------
+                      Intercept 1         1   -0.6612          0.5495           1.4481      0.2288
+                      Intercept 2         1    1.4733          0.5674           6.7421      0.0094
+                      age                 1  -0.00617         0.00965           0.4088      0.5226
+
+                                                  Odds Ratio Estimates                
+
+                                                            95% Wald Confidence Limits
+                                  Effect    Point Estimate                            
+                                  --------  --------------  ------------  ------------
+                                  age                0.994         0.975         1.013
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      55.3  Somers' D     0.128
+                             Percent Discordant      42.5  Gamma         0.131
+                             Percent Tied             2.1  Tau-a         0.082
+                             Pairs                   2573  c             0.564
+
+
+                                                   The Jenner System               04:26 Tuesday, December 1, 2026    23
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information             
+
+                                      Data Set                   WORK.E03        
+                                      Response Variable          lq              
+                                      Number of Response Levels  3               
+                                      Weight Variable            anweight        
+                                      Model                      cumulative logit
+                                      Optimization Technique     Fisher's scoring
+
+                                         Number of Observations Read        90
+                                         Number of Observations Used        90
+                                         Sum of Weights Read           103.717
+                                         Sum of Weights Used           103.717
+
+                                                    Response Profile                   
+
+                                 Ordered Value  lq        Total Frequency  Total Weight
+                                 -------------  --------  ---------------  ------------
+                                             1  1                      24        28.068
+                                             2  2                      43         50.44
+                                             3  3                      23        25.209
+
+                           Probabilities modeled are cumulated over the lower Ordered Values.
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                    Score Test for the Proportional Odds Assumption
+
+                                    Chi-Square        DF  Pr > ChiSq
+                                    ----------  --------  ----------
+                                        1.6886         1      0.1938
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC               221.409                   222.499
+                                  SC                226.408                   229.998
+                                  -2 Log L          217.409                   216.499
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio      0.9098         1      0.3402
+                                   Score                 0.8916         1      0.3450
+                                   Wald                  0.9198         1      0.3375
+
+                                        Analysis of Maximum Likelihood Estimates                  
+
+                      Parameter          DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+                      -----------  --------  --------  --------------  ---------------  ----------
+                      Intercept 1         1   -0.3413          0.7021           0.2364      0.6268
+                      Intercept 2         1    1.8012          0.7275           6.1310      0.0133
+                      edu                 1   -0.0482          0.0503           0.9198      0.3375
+
+                                                  Odds Ratio Estimates                
+
+                                                            95% Wald Confidence Limits
+                                  Effect    Point Estimate                            
+                                  --------  --------------  ------------  ------------
+                                  edu                0.953         0.864         1.052
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      49.0  Somers' D     0.054
+                             Percent Discordant      43.6  Gamma         0.058
+                             Percent Tied             7.5  Tau-a         0.035
+                             Pairs                   2573  c             0.527
+
+
+                                                   The Jenner System               04:26 Tuesday, December 1, 2026    24
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information             
+
+                                      Data Set                   WORK.E04        
+                                      Response Variable          lq              
+                                      Number of Response Levels  3               
+                                      Model                      cumulative logit
+                                      Optimization Technique     Fisher's scoring
+
+                                         Number of Observations Read        90
+                                         Number of Observations Used        90
+
+                                                    Response Profile            
+
+                                        Ordered Value  lq        Total Frequency
+                                        -------------  --------  ---------------
+                                                    1  1                      24
+                                                    2  2                      43
+                                                    3  3                      23
+
+                           Probabilities modeled are cumulated over the lower Ordered Values.
+
+                                                Class Level Information        
+
+                                                              Design Variables
+                                        Class      Value                       
+                                        ---------  --------  --------  --------
+                                        democracy  1                1         0
+                                                   2                0         1
+                                                   3                0         0
+                                        income     1                1         0
+                                                   2                0         1
+                                                   3                0         0
+                                        _SCLACT    1                1         0
+                                                   2                0         1
+                                                   3                0         0
+                                        trust      1                1         0
+                                                   2                0         1
+                                                   3                0         0
+
+                                               Step 0. Intercept entered:
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                   -2 Log L = 189.723
+
+                                                Residual Chi-Square Test    
+
+                                            Chi-Square        DF  Pr > ChiSq
+                                            ----------  --------  ----------
+                                                9.2418         9      0.4153
+
+                                           Step 1. Effect democracy entered:
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC               193.723                   193.825
+                                  SC                198.723                   203.824
+                                  -2 Log L          189.723                   185.825
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio      3.8982         2      0.1424
+                                   Score                 3.6583         2      0.1606
+                                   Wald                  3.9866         2      0.1362
+
+                                                Residual Chi-Square Test    
+
+                                            Chi-Square        DF  Pr > ChiSq
+                                            ----------  --------  ----------
+                                                5.5887         7      0.5885
+
+                                          Step 2. Effect democracy is removed:
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                   -2 Log L = 189.723
+
+                                                Residual Chi-Square Test    
+
+                                            Chi-Square        DF  Pr > ChiSq
+                                            ----------  --------  ----------
+                                                9.2418         9      0.4153
+
+      NOTE: Model building terminates because the last effect entered is removed by the Wald statistic criterion.
+
+                                             Summary of Stepwise Selection                                   
+
+                            Effect
+               Step  Entered    Removed          DF  Number In  Score Chi-Square  Wald Chi-Square  Pr > ChiSq
+           --------  ---------  ---------  --------  ---------  ----------------  ---------------  ----------
+                  1  democracy                    2          1            3.6583                       0.1606
+                  2             democracy         2          0                             3.9866      0.1362
+
+                                        Analysis of Maximum Likelihood Estimates                       
+
+                 Parameter          DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq  Exp(Est)
+                 -----------  --------  --------  --------------  ---------------  ----------  --------
+                 Intercept 1         1   -1.0116          0.2384          18.0107      <.0001     0.364
+                 Intercept 2         1    1.0692          0.2417          19.5739      <.0001     2.913
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant       0.0  Somers' D     0.000
+                             Percent Discordant       0.0  Gamma             .
+                             Percent Tied           100.0  Tau-a         0.000
+                             Pairs                   2573  c             0.500
+
+
+                                                   The Jenner System               04:26 Tuesday, December 1, 2026    25
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information             
+
+                                      Data Set                   WORK.E04        
+                                      Response Variable          lq              
+                                      Number of Response Levels  3               
+                                      Model                      cumulative logit
+                                      Optimization Technique     Fisher's scoring
+
+                                         Number of Observations Read        90
+                                         Number of Observations Used        90
+
+                                                    Response Profile            
+
+                                        Ordered Value  lq        Total Frequency
+                                        -------------  --------  ---------------
+                                                    1  1                      24
+                                                    2  2                      43
+                                                    3  3                      23
+
+                           Probabilities modeled are cumulated over the lower Ordered Values.
+
+                                                Class Level Information        
+
+                                                              Design Variables
+                                        Class      Value                       
+                                        ---------  --------  --------  --------
+                                        democracy  1                1         0
+                                                   2                0         1
+                                                   3                0         0
+                                        income     1                1         0
+                                                   2                0         1
+                                                   3                0         0
+                                        _SCLACT    1                1         0
+                                                   2                0         1
+                                                   3                0         0
+                                        trust      1                1         0
+                                                   2                0         1
+                                                   3                0         0
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                    Score Test for the Proportional Odds Assumption
+
+                                    Chi-Square        DF  Pr > ChiSq
+                                    ----------  --------  ----------
+                                        6.2504         8      0.6192
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC               193.723                   202.172
+                                  SC                198.723                   227.170
+                                  -2 Log L          189.723                   182.172
+
+                                  R-Square    0.0805  Max-rescaled R-Square    0.0916
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio      7.5510         8      0.4785
+                                   Score                 7.4548         8      0.4884
+                                   Wald                  7.0925         8      0.5267
+
+                                               Type 3 Analysis of Effects           
+
+                                    Effect           DF  Wald Chi-Square  Pr > ChiSq
+                                    ---------  --------  ---------------  ----------
+                                    democracy         2           4.5431      0.1032
+                                    income            2           0.0014      0.9993
+                                    _SCLACT           2           2.8061      0.2458
+                                    trust             2           0.8394      0.6572
+
+                                        Analysis of Maximum Likelihood Estimates                           
+
+             Parameter                  DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq  Exp(Est)
+             ---------  --------  --------  --------  --------------  ---------------  ----------  --------
+             Intercept  1                1   -0.5770          0.8408           0.4710      0.4925     0.562
+             Intercept  2                1    1.6481          0.8592           3.6792      0.0551     5.197
+             democracy  1                1   -1.0356          0.4869           4.5250      0.0334     0.355
+             democracy  2                1   -0.7407          0.5875           1.5892      0.2074     0.477
+             income     1                1   0.00522          0.6657           0.0001      0.9937     1.005
+             income     2                1   -0.0113          0.7014           0.0003      0.9872     0.989
+             _SCLACT    1                1   -0.8139          0.5263           2.3920      0.1220     0.443
+             _SCLACT    2                1   -0.0722          0.4796           0.0227      0.8803     0.930
+             trust      1                1    0.5205          0.5751           0.8190      0.3655     1.683
+             trust      2                1    0.4390          0.6119           0.5147      0.4731     1.551
+
+                                                  Odds Ratio Estimates                    
+
+                                                                95% Wald Confidence Limits
+                              Effect            Point Estimate                            
+                              ----------------  --------------  ------------  ------------
+                              democracy 1 vs 3           0.355         0.137         0.922
+                              democracy 2 vs 3           0.477         0.151         1.508
+                              income 1 vs 3              1.005         0.273         3.706
+                              income 2 vs 3              0.989         0.250         3.910
+                              _SCLACT 1 vs 3             0.443         0.158         1.243
+                              _SCLACT 2 vs 3             0.930         0.363         2.381
+                              trust 1 vs 3               1.683         0.545         5.195
+                              trust 2 vs 3               1.551         0.467         5.147
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      62.0  Somers' D     0.275
+                             Percent Discordant      34.5  Gamma         0.285
+                             Percent Tied             3.5  Tau-a         0.177
+                             Pairs                   2573  c             0.637
+
+                                                        Estimate                                            
+
+            lq        Label       Estimate  Standard Error   z Value  Pr > |z|     Alpha     Lower     Upper
+            --------  ----------  --------  --------------  --------  --------  --------  --------  --------
+            1         Estimate 1   -1.9009          0.5753     -3.30    0.0010      0.05   -3.0285   -0.7733
+
+                                                        Estimate                                             
+
+           Label                   Estimate  Standard Error   z Value  Pr > |z|     Alpha     Lower     Upper
+           ----------------------  --------  --------------  --------  --------  --------  --------  --------
+           1 vs 2 democracy scale   -1.0356          0.4869     -2.13    0.0334      0.05   -1.9899  -0.08142
+
+                                       Partition for the Hosmer and Lemeshow Test                  
+
+                                               lq = 1              lq = 2              lq = 3
+                        Group     Total  Observed  Expected  Observed  Expected  Observed  Expected
+                     --------  --------  --------  --------  --------  --------  --------  --------
+                            1        10         4      4.74         5      4.19         1      1.07
+                            2         9         4      3.55         3      4.14         2      1.31
+                            3        11         3      3.26         5      5.49         3      2.24
+                            4         9         4      2.57         3      4.51         2      1.92
+                            5         9         4      2.37         3      4.54         2      2.10
+                            6        11         3      2.62         5      5.55         3      2.82
+                            7        10         1      2.24         6      5.03         3      2.73
+                            8         9         0      1.48         8      4.32         1      3.20
+                            9        12         1      1.46         5      5.27         6      5.27
+
+                                        Hosmer and Lemeshow Goodness-of-Fit Test
+
+                                        Chi-Square        DF  Pr > ChiSq
+                                        ----------  --------  ----------
+                                           11.7100        15      0.7008
+

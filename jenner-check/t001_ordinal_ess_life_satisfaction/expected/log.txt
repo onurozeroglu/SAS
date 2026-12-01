@@ -1,0 +1,359 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* small stand-in for ESS10.csv (Swiss respondents) */
+5          libname ess '.';
+NOTE: Library ESS assigned path=..
+6          data ess.ess10;
+7            input cntry $ stflife stfdem polintr hinctnta sclact trstplt gndr agea eduyrs anweight;
+8            datalines;
+99         ;
+100        run;
+NOTE: DATA ESS.ESS10
+
+NOTE: Processing inline DATALINES (90 lines)
+
+NOTE: The data set ESS.ESS10 has 90 observations and 11 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+101
+102        /* format name the script's putn() call looks up */
+103        proc format;
+104          value sfmt 1='Male' 2='Female';
+105        run;
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT sfmt defined (2 ranges).
+106
+107        proc format;
+108         value gndr
+109         1='Male'
+110         2='Female'
+111        ;
+112
+113        data e02;
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT gndr defined (2 ranges).
+114            set ess.ess10;
+115            where cntry='CH';
+116        run;
+NOTE: DATA WORK.E02
+
+
+NOTE: There were 90 observations read from the data set ESS.ESS10.
+      WHERE cntry='CH';
+NOTE: The data set WORK.E02 has 90 observations and 11 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+117
+118        %macro dist001(Var=/*Variable*/);
+119         title "&Var.";
+120        	proc freq data=e02;
+121        	 tables &Var. / out=f02;
+122        	run;
+123        	proc sgplot data=e02;
+124        	 vbar &Var.;
+125        	run;
+126        	title;
+127        %mend dist001;
+128        %dist001(Var=stflife);
+NOTE: PROC FREQ
+NOTE: Output dataset WORK.F02 has 8 observations and 3 variables.
+NOTE: PROC FREQ statement used.
+NOTE: PROC SGPLOT data=WORK.E02
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg
+129        %dist001(Var=stfdem);*d;
+NOTE: PROC FREQ
+NOTE: Output dataset WORK.F02 has 9 observations and 3 variables.
+NOTE: PROC FREQ statement used.
+NOTE: PROC SGPLOT data=WORK.E02
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot1.svg
+130        %dist001(Var=polintr);
+NOTE: PROC FREQ
+NOTE: Output dataset WORK.F02 has 4 observations and 3 variables.
+NOTE: PROC FREQ statement used.
+NOTE: PROC SGPLOT data=WORK.E02
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot2.svg
+131        %dist001(Var=hinctnta);*d;
+NOTE: PROC FREQ
+NOTE: Output dataset WORK.F02 has 10 observations and 3 variables.
+NOTE: PROC FREQ statement used.
+NOTE: PROC SGPLOT data=WORK.E02
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot3.svg
+132        %dist001(Var=SCLACT);
+NOTE: PROC FREQ
+NOTE: Output dataset WORK.F02 has 5 observations and 3 variables.
+NOTE: PROC FREQ statement used.
+NOTE: PROC SGPLOT data=WORK.E02
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot4.svg
+133        %dist001(Var=trstplt);
+NOTE: PROC FREQ
+NOTE: Output dataset WORK.F02 has 11 observations and 3 variables.
+NOTE: PROC FREQ statement used.
+NOTE: PROC SGPLOT data=WORK.E02
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot5.svg
+134        %dist001(Var=GNDR);
+NOTE: PROC FREQ
+NOTE: Output dataset WORK.F02 has 2 observations and 3 variables.
+NOTE: PROC FREQ statement used.
+NOTE: PROC SGPLOT data=WORK.E02
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot6.svg
+135
+136
+137        data e03;
+138        set e02;
+139        *Response: LQ - life satisfaction;
+140        if ^missing(stflife) and stflife<11 then do;
+141        	if 0<=stflife<=6 then lq=1;
+142        	else if 7<=stflife<=8 then lq=2;
+143        	else if 9<=stflife<=10 then lq=3;
+144        end;
+145        else lq=.;
+146        *Response: stfdem - How satisfied with the way democracy works in the country;
+147        if ^missing(stfdem) and stfdem<11 then do;
+148        	if 0<=stfdem<=5 then democracy=1;
+149        	else if 6<=stfdem<=7 then democracy=2;
+150        	else if 8<=stfdem<=10 then democracy=3;
+151        end;
+152        else democracy=.;
+153        *Age;
+154        if ^missing(AGEA) and AGEA<101 then do;
+155        	if AGEA<=100 then age=AGEA;
+156        end;
+157        else age=.;
+158        *Years of education;
+159        if ^missing(eduyrs) and eduyrs<77 then edu=eduyrs;
+160        else if missing(eduyrs) or eduyrs>=77 then edu=.;
+161        *Response: polintr - How interested in politics;
+162        if ^missing(polintr) and polintr<5 then do;
+163        	if 0<=polintr<=1 then interest=1;
+164        	else if 2<=polintr<=3 then interest=2;
+165        	else if polintr=4 then interest=3;
+166        end;
+167        else interest=.;
+168        *Response: trstplt - trust in politicians;
+169        if ^missing(trstplt) and trstplt<11 then do;
+170        	if 0<=trstplt<=4 then trust=1;
+171        	else if 5<=trstplt<=8 then trust=2;
+172        	else if 7<=trstplt<=10  then trust=3;
+173        end;
+174        else trust=.;
+175        *Social activities;
+176        if ^missing(SCLACT) then do;
+177         if SCLACT in (1 2) then _SCLACT=1;
+178         else if SCLACT=3 then _SCLACT=2;
+179         else if SCLACT in (4 5) then _SCLACT=3;
+180        end;
+181        else _SCLACT=.;
+182        *Explanatory;
+183        *Income decile;
+184        if ^missing(hinctnta) and hinctnta<11 then do;
+185        	if 0<=hinctnta<=4 then income=1;
+186        	else if 5<=hinctnta<=8 then income=2;
+187        	else if 9<=hinctnta<=10  then income=3;
+188        end;
+189        else income=.;
+190        if ^missing(gndr) and gndr<9 then _gndr=putn(gndr,'sfmt');
+191        else _gndr='';
+192        run;
+NOTE: DATA WORK.E03
+
+
+NOTE: There were 90 observations read from the data set WORK.E02.
+NOTE: The data set WORK.E03 has 90 observations and 20 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+193
+194        proc sgplot data=e03;
+195        	histogram age;
+196        run;
+NOTE: PROC SGPLOT data=WORK.E03
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot7.svg
+197
+198        proc sgplot data=e03;
+199        	histogram edu;
+200        run;
+NOTE: PROC SGPLOT data=WORK.E03
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot8.svg
+201
+202        data e04;
+203        	set e03;
+204        	where cntry='CH';
+205        run;
+NOTE: DATA WORK.E04
+
+
+NOTE: There were 90 observations read from the data set WORK.E03.
+      WHERE cntry='CH';
+NOTE: The data set WORK.E04 has 90 observations and 20 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+206
+207        proc mi data=e04 nimpute=0;
+208        	var lq democracy age interest trust _SCLACT gndr edu income;
+209        run;
+NOTE: PROC MI data=WORK.E04
+
+NOTE: PROC MI completed.
+210
+211        *Ex.4 Discrimatory performance;
+212        %macro FreqInY001(Var);
+213        	proc freq data=e04;
+214        		tables &Var.*lq;
+215        		ods output CrossTabFreqs=pct01;
+216        	run;
+217        	proc sgplot data=pct01(where=(^missing(RowPercent)));
+218        		vbar &Var. / group=lq groupdisplay=cluster response=RowPercent datalabel datalabelfitpolicy=none;
+219        	run;
+220        %mend FreqInY001;
+221
+222        %FreqInY001(democracy);
+NOTE: PROC FREQ
+NOTE: ODS OUTPUT: CROSSTABFREQS -> WORK.PCT01
+NOTE: PROC FREQ statement used.
+NOTE: PROC SGPLOT data=WORK.PCT01
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot9.svg
+223        %FreqInY001(income);
+NOTE: PROC FREQ
+NOTE: ODS OUTPUT: CROSSTABFREQS -> WORK.PCT01
+NOTE: PROC FREQ statement used.
+NOTE: PROC SGPLOT data=WORK.PCT01
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot10.svg
+224        %FreqInY001(_gndr);
+NOTE: PROC FREQ
+NOTE: ODS OUTPUT: CROSSTABFREQS -> WORK.PCT01
+NOTE: PROC FREQ statement used.
+NOTE: PROC SGPLOT data=WORK.PCT01
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot11.svg
+225        %FreqInY001(trust);
+NOTE: PROC FREQ
+NOTE: ODS OUTPUT: CROSSTABFREQS -> WORK.PCT01
+NOTE: PROC FREQ statement used.
+NOTE: PROC SGPLOT data=WORK.PCT01
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot12.svg
+226        %FreqInY001(interest);
+NOTE: PROC FREQ
+NOTE: ODS OUTPUT: CROSSTABFREQS -> WORK.PCT01
+NOTE: PROC FREQ statement used.
+NOTE: PROC SGPLOT data=WORK.PCT01
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot13.svg
+227        %FreqInY001(_SCLACT);
+NOTE: PROC FREQ
+NOTE: ODS OUTPUT: CROSSTABFREQS -> WORK.PCT01
+NOTE: PROC FREQ statement used.
+NOTE: PROC SGPLOT data=WORK.PCT01
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot14.svg
+228        *Continuous predictors;
+229        proc means data=e03;
+230        	var age edu;
+231        	class lq;
+232        run;
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+233        proc sgpanel data=e04;
+234        	panelby lq / columns=1;
+235        	histogram age;
+236        run;
+NOTE: PROC SGPANEL data=WORK.E04
+
+NOTE: PROC SGPANEL output written to: ./ods_output/sgpanel.svg
+237        proc sgpanel data=e04;
+238        	panelby lq / columns=1;
+239        	histogram edu;
+240        run;
+NOTE: PROC SGPANEL data=WORK.E04
+
+NOTE: PROC SGPANEL output written to: ./ods_output/sgpanel1.svg
+241
+242        *Ex.5 Univariate ordinal models;
+243        %macro UniModel001(Var=/*Variable*/,Ref=/*Refernce category*/);
+244        proc logistic data=e03;
+245         %if %length(&Ref.)>0 %then %do;
+246        	 class &Var. (param=ref ref="&ref.");
+247        	%end;
+248        	model lq = &var.;
+249        	weight anweight;
+250        run;
+251        %Mend UniModel001;
+252        %UniModel001(Var=democracy, Ref=3);
+NOTE: PROC LOGISTIC data=WORK.E03
+
+253        %UniModel001(Var=income, Ref=3);
+NOTE: PROC LOGISTIC data=WORK.E03
+
+254        %UniModel001(Var=gndr, Ref=2);
+NOTE: PROC LOGISTIC data=WORK.E03
+
+255        %UniModel001(Var=trust, Ref=3);
+NOTE: PROC LOGISTIC data=WORK.E03
+
+256        %UniModel001(Var=interest, Ref=3);
+NOTE: PROC LOGISTIC data=WORK.E03
+
+257        %UniModel001(Var=_SCLACT, Ref=3);
+NOTE: PROC LOGISTIC data=WORK.E03
+
+258
+259        %UniModel001(Var=age);
+NOTE: PROC LOGISTIC data=WORK.E03
+
+260        %UniModel001(Var=edu);
+NOTE: PROC LOGISTIC data=WORK.E03
+
+261
+262        *Ex. 6 Exploratory analysis;
+263        proc logistic data=e04;
+264        	class democracy (param=ref ref='3')  income (param=ref ref='3') _SCLACT (param=ref ref='3') trust (param=ref ref='3');;
+265        	model lq =  democracy income age _SCLACT trust /*edu*/ / expb
+266        	selection=Stepwise sle=0.2 /*Forward | Backward | Stepwise*/;
+267        run;
+NOTE: PROC LOGISTIC data=WORK.E04
+
+268
+269        *Ex. 7 Final model of the life satisfaction;
+270        ods graphics on;
+NOTE: ODS Graphics is ON (format=SVG).
+271        proc logistic data=e04 plots(only)=(oddsratio calibration);
+272        	class democracy (param=ref ref='3')  income (param=ref ref='3')
+273        	_sclact (param=ref ref='3') trust (param=ref ref='3')
+274        	;
+275        	model lq /*(ref='1')*/=  democracy income _sclact trust /*edu*/ / expb /*link=glogit*/  lackfit rsq;
+276        	output out=out p=pred difdev=difdev difchisq=difchisq h=leverage c=c;
+277
+278        	*Ex. 8 Probabilities democracy=1 and income=1 and trust=0 and _sclact=1;
+279        	estimate Intercept 1		trust 1 0	democracy 1 0    income 1 0  _sclact 1 0  /*edu 1*/ / e cl category='1';
+280
+281        	*Ex. 9 Contrast for difference in requested levels;
+282        	estimate '1 vs 2 democracy scale' democracy 1 0 / e cl;
+283        run;
+NOTE: PROC LOGISTIC data=WORK.E04
+
+NOTE: Output dataset WORK.OUT written with 180 observations.
+NOTE: ODS plot written: ./ods_output/logistic_orplot.svg
+NOTE: ODS plot written: ./ods_output/logistic_calibrationplot.svg
+NOTE: PROC LOGISTIC ODS Graphics generated.
+284        ods graphics off;
+NOTE: ODS Graphics is OFF.
+285
+286

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_ordinal_ess_life_satisfaction",
+  "source_file": "Ordinal_Project_Codes.sas",
+  "source_blob_sha": "34deb1160240d49e958e3f427b1f723840bec074",
+  "source_commit": "62d0c48c936ed8385bc409d6fc7a7a54f7bf7f4d",
+  "notes": "Lines 33-end of the script, byte-identical; autoexec supplies a 90-row stand-in for ESS10.csv (ess.ess10) and the SFMT format that the putn() call looks up."
+}
