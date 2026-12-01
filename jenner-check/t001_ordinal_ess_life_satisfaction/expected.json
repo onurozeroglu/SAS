@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-01T04:26:52.733379Z",
+  "_captured_run_id": "r_ba001a4341574009a1286fe982eccc09",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set ESS.ESS10 has 90 observations and 11 variables.",
+    "NOTE: The data set WORK.E02 has 90 observations and 11 variables.",
+    "NOTE: The data set WORK.E03 has 90 observations and 20 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
